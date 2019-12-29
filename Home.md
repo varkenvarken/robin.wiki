@@ -2,6 +2,7 @@ Welcome to the robin wiki!
 
 Basically this is a rolling list of plans for the SoC that I am implementing on an iCEbreaker board.
 
+* nitpick source files with iverilog [because yosys is very lenient]
 * Reset button, with proper debouncing [planned]
 * halt and reset vectors on the cpu
 * assembler for the new cpu
