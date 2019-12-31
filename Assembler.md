@@ -1,5 +1,53 @@
 A small assembler is provided for the Robin SoC as a python program.
 
-Because of the limited number of instructions and address modes the assembler is small. It supports expressions as well as user defined macros. Its output is a flat file of bytes. Future development may add support for Intel hex files.
+Because of the limited number of instructions and address modes the assembler is small. It supports expressions as well as user defined macros. Its output is a flat file of bytes or an Intel .hex file.
 
-[documentation in progress]
+To give an idea of its current capabilities, a sample is shown below. Note that push and call are not actual cpu instructions but macros. A sample macro file is shown at the end.
+
+    start: 0x200
+
+    readline:   ; read characters until newline (10) into buffer pointer to by r2
+        push r5
+        move r4,r2,0
+        move tmp,0,0
+        move r5,0,0
+        load r5,#10 ; newline
+    getcharloop:
+        call #getchar
+        pop link
+        cmp tmp2,tmp,r5
+        beq readlinedone
+        stor tmp,r4,0
+        move r4,r4,1
+        bra getcharloop
+    readlinedone:
+        move tmp,0,0
+        stor tmp,r4,0
+        pop r5
+        return
+
+Sample macros file
+
+	#define jump x
+		load link,${x}
+		jal link,link,0
+	#end
+
+	#define call x
+		push link
+		jump ${x}
+	#end
+
+	#define return
+		jal 0,link,0
+	#end
+
+	#define push x
+		mover sp,sp,-1
+		storl ${x},sp,0
+	#end
+
+	#define pop x
+		loadl ${x},sp,0
+		mover sp,sp,1
+	#end
