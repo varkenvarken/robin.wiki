@@ -9,7 +9,7 @@ Basically this is a rolling list of plans for the SoC that I am implementing on 
 * Reset button, with proper debouncing [done [Blog article](https://fpga.michelanders.nl/2020/01/monitor-program-reset-button.html)]
 * halt and reset vectors on the cpu
 * assembler for the new cpu [mostly done, but undocumented]
-* better/bigger memory system [added spram [Blog article on spram(https://fpga.michelanders.nl/2020/01/more-memory.html)]
+* better/bigger memory system [added spram [Blog article on] spram(https://fpga.michelanders.nl/2020/01/more-memory.html)]
 * Memory mapped serial I/O [done mostly, but undocumented]
 * CPU, with ALU [done mostly, but undocumented]
 * UART, with FIFOs [done]
