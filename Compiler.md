@@ -12,6 +12,8 @@ We focus on code generation first so we can test the robin cpu/soc we some reali
 ## Next
 * switch statements, including labels.
 * compound assignments (+= -= ...)
+* bitwise shift operators (<< >>)
+* conditional operator ( ?: )
 
 ## Already working
 * function declarations and function definitions work.
@@ -23,10 +25,9 @@ Things like casts or the address of operator do not work at the moment
 * automatic variables of type int and char are supported as well as pointers.
 
 int and char variables can have initializers
-* global variables of type int and char are supported as well as pointers.
-int and char variables can have initializers as can char* variables
+* global variables of type int and char are supported as well as pointers. int and char variables can have initializers as can char* variables
 
-## additional features
+## Additional features
 * address of operator (&)
 * float
 * explicit casts
