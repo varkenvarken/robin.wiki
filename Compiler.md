@@ -31,5 +31,7 @@ We focus on code generation first so we can test the robin cpu/soc we some reali
 ## Will probably not be implemented
 * goto statement. Will certainly not be implemented.
 * struct?
+* union?
+* bitfields
 * typedef?
 * sizeof?
