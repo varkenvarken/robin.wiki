@@ -18,13 +18,9 @@ We focus on code generation first so we can test the robin cpu/soc we some reali
 ## Already working
 * function declarations and function definitions work.
 * Expressions that support most binary and unary arithmetical and logical operations including function calls and dereferencing.
-
-Things like casts or the address of operator do not work at the moment
 * while loops, do/while loops, for statements and if/else statements are implemented.
 * break or continue statements
-* automatic variables of type int and char are supported as well as pointers.
-
-int and char variables can have initializers
+* automatic variables of type int and char are supported as well as pointers. int and char variables can have initializers
 * global variables of type int and char are supported as well as pointers. int and char variables can have initializers as can char* variables
 
 ## Additional features
