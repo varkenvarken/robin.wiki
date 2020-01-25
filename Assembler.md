@@ -2,7 +2,7 @@ A small assembler is provided for the Robin SoC as a python program.
 
 Because of the limited number of instructions and address modes the assembler is small. It supports expressions as well as user defined macros. Its output is a flat file of bytes or an Intel .hex file.
 
-To give an idea of its current capabilities, a sample is shown below. Note that push and call are not actual cpu instructions but macros. A sample macro file is shown at the end. The assembler also comes with a bunch of built in aliases for registers (like tmp and link) as defined in [this spreadsheet](https://docs.google.com/spreadsheets/d/1m5of9HBIpvjJgq9cXERxHCaBias4ReL4gHMI1H4NIDQ/edit?usp=drivesdk)
+To give an idea of its current capabilities, a sample is shown below. Note that return and call are not actual cpu instructions but macros. A sample macro file is shown at the end. The assembler also comes with a bunch of built in aliases for registers (like tmp and link) as defined in [this spreadsheet](https://docs.google.com/spreadsheets/d/1m5of9HBIpvjJgq9cXERxHCaBias4ReL4gHMI1H4NIDQ/edit?usp=drivesdk)
 
     start: 0x200
 
@@ -42,12 +42,3 @@ Sample macros file
 		jal 0,link,0
 	#end
 
-	#define push x
-		mover sp,sp,-1
-		storl ${x},sp,0
-	#end
-
-	#define pop x
-		loadl ${x},sp,0
-		mover sp,sp,1
-	#end
