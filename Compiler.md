@@ -7,15 +7,16 @@ Basically all we have to focus on is code generation. It generates assembly code
 We focus on code generation first so we can test the robin cpu/soc we some realistic bits of code. The flip side is that we hardly do any semantic checking. For now it is perfectly acceptable to pass a char* to a function expecting an int for example 
 
 ## Currently working on
-* bitwise shift operators (<< >>)
+* bugs in short circuit code for logical and (&&) or (||) and ternary (?:)
 
 ## Next
 * switch statements, including labels.
-* compound assignments (+= -= ...)
 
 ## Already working
 * function declarations and function definitions work.
 * Expressions that support most binary and unary arithmetical and logical operations including function calls and dereferencing and also the conditional operator ( ?: )
+* bitwise shift operators (<< >>)
+* compound assignments (+= -= ...) mostly implemented except for &&= ||=
 * while loops, do/while loops, for statements and if/else statements are implemented as is the comma operator
 * break or continue statements
 * automatic variables of type int and char are supported as well as pointers. int and char variables can have initializers
