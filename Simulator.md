@@ -6,7 +6,7 @@ This allows for easier debugging because with the simulator we can perform singl
 
 This will not guarantee that the hardware is functioning properly but will at least verify whether changes in the compiler or assembler would break something.
 
-The idea is then to have contineous integration (CI) in the form of GitHub actions that are triggered on every push. These actions will be performed for several small libraries in the libc folder, each consisting of:
+The idea is then to have continuous integration (CI) in the form of GitHub actions that are triggered on every push. These actions will be performed for several small libraries in the libc folder, each consisting of:
 
 * compilation of the relevant C source code
 * assembly of the resulting .s files into executable *.bin files
