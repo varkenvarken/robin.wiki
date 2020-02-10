@@ -1,8 +1,8 @@
 # The current state of the compiler
 
-It parses all of the c99 standard (no big deal because of the fantastic [Pycparser](https://github.com/eliben/pycparser) package)
+[compiler.py](https://github.com/varkenvarken/robin/blob/master/bin/compiler.py) parses all of the c99 standard (no big deal because of the fantastic [Pycparser](https://github.com/eliben/pycparser) package)
 
-Basically all we have to focus on is code generation. It generates assembly code that can be parsed by the [assembler](https://github.com/varkenvarken/robin/blob/master/assembler.py)
+Basically all we have to focus on is code generation. It generates assembly code that can be parsed by the [assembler](https://github.com/varkenvarken/robin/blob/master/bin/assembler.py)
 
 We focus on code generation first so we can test the robin cpu/soc we some realistic bits of code. The flip side is that we hardly do any semantic checking. For now it is perfectly acceptable to pass a char* to a function expecting an int for example 
 
