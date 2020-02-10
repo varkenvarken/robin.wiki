@@ -1,4 +1,4 @@
-A small assembler is provided for the Robin SoC as a python program.
+A small assembler is provided for the Robin SoC as a [python program](https://github.com/varkenvarken/robin/blob/master/bin/assembler.py).
 
 Because of the limited number of instructions and address modes the assembler is small. It supports expressions as well as user defined macros. Its output is a flat file of bytes or an [Intel .hex file](https://en.wikipedia.org/wiki/Intel_HEX).
 
