@@ -26,7 +26,7 @@ To give an idea of its current capabilities, a sample is shown below. Note that 
         pop r5
         return
 
-Sample macros file
+Sample macros file ([lib.S](https://github.com/varkenvarken/robin/blob/master/bin/lib.S))
 
 	#define jump x
 		load link,${x}
