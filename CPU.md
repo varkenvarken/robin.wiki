@@ -24,3 +24,5 @@ If we really need to keep the setxxx instructions we could generalize these to
     [Set][R0][R1][Cond]
 
 An even wilder idea is to combine these two: a branch would have R0 as one of the immutable registers r0,r1 while the set could have offset of zero (or not, for an atomic set-and-branch)
+
+A variant of this last approach is now implemented an is described [in this article](https://fpga.michelanders.nl/2020/02/instruction-set-architecture.html)
