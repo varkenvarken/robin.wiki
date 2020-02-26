@@ -45,17 +45,21 @@ Sample macros file ([lib.S](https://github.com/varkenvarken/robin/blob/master/bi
 
 ## calling the assembler
 
-python3 assembler.py [options] files
+    python3 assembler.py [options] files
 
--l  --labels   print list of labels to stderr
+    -l  --labels   print list of labels to stderr
+                   shows the addresses corresponding to the labels
 
--u  --usage    show allowed syntax and exit
+    -u  --usage    show allowed syntax and exit
+                   a list of all available instructions and their meaning
 
--d  --debug    dump internal code representation
+    -d  --debug    dump internal code representation
+                   addresses and bytecode along with the original source
 
--i  --ihex     produce output in Intel HEX format
+    -i  --ihex     produce output in Intel HEX format
 
--v  --hex      produce output in Verilog HEX format
+    -v  --hex      produce output in Verilog HEX format
+                   useful for generating firmware to be loaded into brams
 
 Without any files stdin is read.
 
